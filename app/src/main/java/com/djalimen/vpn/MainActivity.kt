@@ -195,7 +195,7 @@ class MainActivity : ComponentActivity() {
         page.addView(footer, matchWidth())
 
         val scroll = ScrollView(this).apply {
-            fillViewport = true
+            isFillViewport = true
             setBackgroundColor(0xFF07111F.toInt())
             addView(page, ViewGroup.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT,
